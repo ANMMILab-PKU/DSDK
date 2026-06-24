@@ -1,0 +1,11 @@
+numpy
+scipy
+scikit-image
+matplotlib
+tqdm
+PyYAML
+pydicom
+SimpleITK
+torch
+torchvision
+pytomography

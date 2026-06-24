@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and scheduler output
+logs/
+*.log
+*.out
+*.err
+slurm-*.out
+
+# Local data, outputs, and model artifacts
+data/
+cache/
+tmp/
+outputs/
+results/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# GitHub demo release assets
+!sample_data/
+!sample_data/lu177_1e5/
+!sample_data/lu177_1e5/case_lu177_1e5/
+!sample_data/lu177_1e5/case_lu177_1e5/gt.npy
+!sample_data/lu177_1e5/case_lu177_1e5/x_dose1e+05.npy
+!sample_data/lu177_1e5/case_lu177_1e5/proj_dose1e+05.npy
+!sample_data/lu177_1e5/case_lu177_1e5/mumap.npy
+!demo/demo_results/
+!demo/demo_results/lu177_1e5/
+!demo/demo_results/lu177_1e5/recon.npy
+!demo/demo_results/lu177_1e5/x_low.npy
+!demo/demo_results/lu177_1e5/metrics.json
+!demo/demo_results/lu177_1e5/gt_osem_dsdk_overlay.png
+
+# Archive snapshots
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Large/private medical imaging inputs
+*.dcm
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.raw
+!dsdk/data/
+!dsdk/data/dataset_fp.py

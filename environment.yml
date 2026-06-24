@@ -1,0 +1,21 @@
+name: ac225-spect-dsdk
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - scikit-image
+  - matplotlib
+  - tqdm
+  - pyyaml
+  - pydicom
+  - simpleitk
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1
+  - pip:
+      - pytomography

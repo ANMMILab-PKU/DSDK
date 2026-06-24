@@ -1,0 +1,1 @@
+"""Projection-domain physics helpers."""

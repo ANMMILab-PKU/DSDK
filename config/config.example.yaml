@@ -1,0 +1,43 @@
+# Copy this file outside version control and replace placeholder paths locally.
+# Do not commit patient data, model weights, or institution-specific paths.
+
+paths:
+  simind_root: path/to/simind
+  smc_dir: path/to/simind/smc_dir
+  lu177_train_root: path/to/lu177/train
+  lu177_test_root: path/to/lu177/test
+  ac225_patient_root: path/to/ac225/patient_root
+  ac225_iq_data_root: path/to/ac225_iq/datasets
+  output_root: path/to/local/results_outside_repo
+  checkpoint_root: path/to/local/checkpoints_outside_repo
+
+subject:
+  # Use a local anonymized subject identifier, not a clinical patient number.
+  default_id: patient_001
+  projection_relative_path: tomo/1d/proj/proj.dcm
+  ct_relative_path: tomo/1d/ct_ac
+
+iq_cases:
+  case_001:
+    projection: path/to/iq/case_001/proj.dcm
+    ct_dir: path/to/iq/case_001/ct
+  case_002:
+    projection: path/to/iq/case_002/proj.dcm
+    ct_dir: path/to/iq/case_002/ct
+  case_003:
+    projection: path/to/iq/case_003/proj.dcm
+    ct_dir: path/to/iq/case_003/ct
+  case_004:
+    projection: path/to/iq/case_004/proj.dcm
+    ct_dir: path/to/iq/case_004/ct
+  case_005:
+    projection: path/to/iq/case_005/proj.dcm
+    ct_dir: path/to/iq/case_005/ct
+  case_006:
+    projection: path/to/iq/case_006/proj.dcm
+    ct_dir: path/to/iq/case_006/ct
+
+runtime:
+  device: cuda
+  collimator_name: SY-HE
+  num_workers: 4
